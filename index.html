@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For My Love ❤️</title>
+<style>
+body{
+    background: linear-gradient(135deg,#ff758c,#ff7eb3);
+    font-family: Arial;
+    text-align:center;
+    color:white;
+    padding-top:100px;
+}
+
+h1{
+    font-size:40px;
+}
+
+button{
+    background:white;
+    color:#ff4d6d;
+    border:none;
+    padding:15px 30px;
+    margin:10px;
+    font-size:18px;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff4d6d;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Hey Palchin ❤️</h1>
+<h2>What should I call you today? 😏</h2>
+
+<button onclick="showMessage('darling')">Darling</button>
+<button onclick="showMessage('babe')">Babe</button>
+<button onclick="showMessage('baby')">Baby</button>
+
+<h3 id="message"></h3>
+
+<script>
+function showMessage(name){
+    document.getElementById("message").innerHTML =
+    "Aww my " + name + " ❤️ You are the cutest person in my life. I’m lucky to have you Palchin 💕";
+}
+</script>
+
+</body>
+</html>
